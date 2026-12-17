@@ -2,6 +2,9 @@
 const express = require("express");
 const app = express();
 
+// Format JSON responses with four-space indentation for readability.
+app.set("json spaces", 4);
+
 const extractRoutes = require("./routes/extract.routes");
 const errorHandler = require("./middleware/error.middleware");
 const requestIdMiddleware = require("./middleware/request-id.middleware");

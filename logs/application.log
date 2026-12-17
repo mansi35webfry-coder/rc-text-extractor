@@ -1,1 +1,46 @@
 {"level":"info","message":"Server running on port 5000","timestamp":"2026-12-17 17:38:30"}
+{"level":"info","message":"Incoming request","method":"POST","requestId":"2638d87e-1fed-4e4d-bf4f-1a2c52acff28","timestamp":"2026-12-17 17:38:41","url":"/api/rc/upload"}
+{"level":"info","message":"RC document upload started","requestId":"2638d87e-1fed-4e4d-bf4f-1a2c52acff28","timestamp":"2026-12-17 17:38:41"}
+{"level":"info","message":"File type verification successful","requestId":"2638d87e-1fed-4e4d-bf4f-1a2c52acff28","timestamp":"2026-12-17 17:38:42"}
+{"level":"info","message":"Starting text extraction","requestId":"2638d87e-1fed-4e4d-bf4f-1a2c52acff28","timestamp":"2026-12-17 17:38:42"}
+{"level":"info","message":"Text extraction completed successfully","requestId":"2638d87e-1fed-4e4d-bf4f-1a2c52acff28","timestamp":"2026-12-17 17:39:04"}
+{"level":"info","message":"RC data parsing completed","requestId":"2638d87e-1fed-4e4d-bf4f-1a2c52acff28","timestamp":"2026-12-17 17:39:04"}
+{"level":"warn","message":"RC document validation failed","requestId":"2638d87e-1fed-4e4d-bf4f-1a2c52acff28","timestamp":"2026-12-17 17:39:04"}
+{"level":"info","message":"Incoming request","method":"POST","requestId":"67e02f42-90ca-477e-a010-111d1a97f4d2","timestamp":"2026-12-17 17:39:09","url":"/api/rc/upload"}
+{"level":"info","message":"RC document upload started","requestId":"67e02f42-90ca-477e-a010-111d1a97f4d2","timestamp":"2026-12-17 17:39:09"}
+{"level":"info","message":"File type verification successful","requestId":"67e02f42-90ca-477e-a010-111d1a97f4d2","timestamp":"2026-12-17 17:39:09"}
+{"level":"info","message":"Starting text extraction","requestId":"67e02f42-90ca-477e-a010-111d1a97f4d2","timestamp":"2026-12-17 17:39:09"}
+{"level":"info","message":"Text extraction completed successfully","requestId":"67e02f42-90ca-477e-a010-111d1a97f4d2","timestamp":"2026-12-17 17:39:38"}
+{"level":"info","message":"RC data parsing completed","requestId":"67e02f42-90ca-477e-a010-111d1a97f4d2","timestamp":"2026-12-17 17:39:38"}
+{"level":"warn","message":"RC document validation failed","requestId":"67e02f42-90ca-477e-a010-111d1a97f4d2","timestamp":"2026-12-17 17:39:38"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-17 17:42:58"}
+{"level":"info","message":"Incoming request","method":"POST","requestId":"959b4a6b-31f0-465d-9777-f8c69684dfcd","timestamp":"2026-12-17 17:43:04","url":"/api/rc/upload"}
+{"level":"info","message":"RC document upload started","requestId":"959b4a6b-31f0-465d-9777-f8c69684dfcd","timestamp":"2026-12-17 17:43:04"}
+{"level":"info","message":"File type verification successful","requestId":"959b4a6b-31f0-465d-9777-f8c69684dfcd","timestamp":"2026-12-17 17:43:04"}
+{"level":"info","message":"Starting text extraction","requestId":"959b4a6b-31f0-465d-9777-f8c69684dfcd","timestamp":"2026-12-17 17:43:04"}
+{"level":"info","message":"Text extraction completed successfully","requestId":"959b4a6b-31f0-465d-9777-f8c69684dfcd","timestamp":"2026-12-17 17:43:26"}
+{"level":"info","message":"RC data parsing completed","requestId":"959b4a6b-31f0-465d-9777-f8c69684dfcd","timestamp":"2026-12-17 17:43:26"}
+{"extractedFields":["registrationNumber","ownerName","vehicleClass","fuelType","maker","engineNumber"],"level":"warn","message":"RC document validation failed Invalid or missing vehicle registration number.","missingFields":[],"requestId":"959b4a6b-31f0-465d-9777-f8c69684dfcd","timestamp":"2026-12-17 17:43:26"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-17 17:51:30"}
+{"level":"info","message":"Incoming request","method":"POST","requestId":"1135cacb-2078-428a-9a4b-125f74ab3d1b","timestamp":"2026-12-17 17:51:38","url":"/api/rc/upload"}
+{"level":"info","message":"RC document upload started","requestId":"1135cacb-2078-428a-9a4b-125f74ab3d1b","timestamp":"2026-12-17 17:51:38"}
+{"level":"info","message":"File type verification successful","requestId":"1135cacb-2078-428a-9a4b-125f74ab3d1b","timestamp":"2026-12-17 17:51:38"}
+{"level":"info","message":"Starting text extraction","requestId":"1135cacb-2078-428a-9a4b-125f74ab3d1b","timestamp":"2026-12-17 17:51:38"}
+{"level":"info","message":"Text extraction completed successfully","requestId":"1135cacb-2078-428a-9a4b-125f74ab3d1b","timestamp":"2026-12-17 17:51:55"}
+{"level":"info","message":"RC data parsing completed","requestId":"1135cacb-2078-428a-9a4b-125f74ab3d1b","timestamp":"2026-12-17 17:51:55"}
+{"level":"info","message":"RC document validation successful","requestId":"1135cacb-2078-428a-9a4b-125f74ab3d1b","timestamp":"2026-12-17 17:51:55"}
+{"level":"info","message":"Incoming request","method":"POST","requestId":"c38bcab9-bb84-48e9-8d90-9811f0912d64","timestamp":"2026-12-17 17:53:10","url":"/api/rc/upload"}
+{"level":"info","message":"RC document upload started","requestId":"c38bcab9-bb84-48e9-8d90-9811f0912d64","timestamp":"2026-12-17 17:53:10"}
+{"level":"info","message":"File type verification successful","requestId":"c38bcab9-bb84-48e9-8d90-9811f0912d64","timestamp":"2026-12-17 17:53:10"}
+{"level":"info","message":"Starting text extraction","requestId":"c38bcab9-bb84-48e9-8d90-9811f0912d64","timestamp":"2026-12-17 17:53:10"}
+{"level":"info","message":"Text extraction completed successfully","requestId":"c38bcab9-bb84-48e9-8d90-9811f0912d64","timestamp":"2026-12-17 17:53:35"}
+{"level":"info","message":"RC data parsing completed","requestId":"c38bcab9-bb84-48e9-8d90-9811f0912d64","timestamp":"2026-12-17 17:53:35"}
+{"level":"info","message":"RC document validation successful","requestId":"c38bcab9-bb84-48e9-8d90-9811f0912d64","timestamp":"2026-12-17 17:53:35"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-17 18:02:26"}
+{"level":"info","message":"Incoming request","method":"POST","requestId":"27c129b9-8087-4172-9975-714ad82b1792","timestamp":"2026-12-17 18:02:31","url":"/api/rc/upload"}
+{"level":"info","message":"RC document upload started","requestId":"27c129b9-8087-4172-9975-714ad82b1792","timestamp":"2026-12-17 18:02:31"}
+{"level":"info","message":"File type verification successful","requestId":"27c129b9-8087-4172-9975-714ad82b1792","timestamp":"2026-12-17 18:02:31"}
+{"level":"info","message":"Starting text extraction","requestId":"27c129b9-8087-4172-9975-714ad82b1792","timestamp":"2026-12-17 18:02:31"}
+{"level":"info","message":"Text extraction completed successfully","requestId":"27c129b9-8087-4172-9975-714ad82b1792","timestamp":"2026-12-17 18:02:58"}
+{"level":"info","message":"RC data parsing completed","requestId":"27c129b9-8087-4172-9975-714ad82b1792","timestamp":"2026-12-17 18:02:58"}
+{"level":"info","message":"RC document validation successful","requestId":"27c129b9-8087-4172-9975-714ad82b1792","timestamp":"2026-12-17 18:02:58"}

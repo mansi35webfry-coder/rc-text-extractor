@@ -88,12 +88,24 @@ router.post("/upload", upload.single("rc"), async (req, res) => {
         const validation = validateRC(rcData, extractedText);
 
         if (!validation.valid) {
-            logger.warn("RC document validation failed", { requestId });
+
+            // Identify successfully extracted fields
+            const extractedFields = Object.keys(rcData).filter(
+                field => rcData[field] !== null
+            );
+
+            logger.warn("RC document validation failed", {
+                requestId,
+                message: validation.message,
+                missingFields: validation.missingFields || [],
+                extractedFields
+            });
 
             return res.status(422).json({
                 success: false,
                 message: validation.message,
-                missingFields: validation.missingFields || []
+                missingFields: validation.missingFields || [],
+                data: rcData
             });
         }
 
