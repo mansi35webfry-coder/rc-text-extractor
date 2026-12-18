@@ -1,11 +1,13 @@
 
 const express = require("express");
+require("dotenv").config();
 const app = express();
 
 // Format JSON responses with four-space indentation for readability.
 app.set("json spaces", 4);
 
 const extractRoutes = require("./routes/extract.routes");
+const locationRoutes = require("./routes/location.routes");
 const errorHandler = require("./middleware/error.middleware");
 const requestIdMiddleware = require("./middleware/request-id.middleware");
 const logger = require("./utils/logger");
@@ -20,7 +22,8 @@ app.use((req, res, next) => {
     logger.info("Incoming request", {
         requestId: req.requestId,
         method: req.method,
-        url: req.url
+        // Keep search text, addresses, and query parameters out of access logs.
+        path: req.path
     });
 
     next();
@@ -28,6 +31,7 @@ app.use((req, res, next) => {
 
 // Register routes
 app.use("/api/rc", extractRoutes);
+app.use("/api/location", locationRoutes);
 
 // Global error handler
 app.use(errorHandler);

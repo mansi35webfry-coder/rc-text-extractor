@@ -60,3 +60,60 @@
 {"level":"info","message":"Text extraction completed successfully","requestId":"cd3df294-5925-4506-96b7-1b428f185449","timestamp":"2026-12-18 14:26:49"}
 {"level":"info","message":"RC data parsing completed","requestId":"cd3df294-5925-4506-96b7-1b428f185449","timestamp":"2026-12-18 14:26:49"}
 {"level":"info","message":"RC document validation successful","requestId":"cd3df294-5925-4506-96b7-1b428f185449","timestamp":"2026-12-18 14:26:49"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 15:18:28"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"2dbf008d-d088-4fd1-9744-3033fe8e0d56","timestamp":"2026-12-18 15:19:22","url":"/api/location/autocomplete?query=Connaught%20Place"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"cacc5897-5f62-473a-b780-18694ec12a92","timestamp":"2026-12-18 15:19:25","url":"/api/location/autocomplete?query=Connaught%20Place"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"7c7602d9-5cc1-43c1-aa14-5ade06158534","timestamp":"2026-12-18 15:23:41","url":"/api/location/autocomplete?query=Connaught%20Place"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"88860438-aea3-4e80-85a5-0f8346d261da","timestamp":"2026-12-18 15:25:24","url":"/api/location/autocomplete?query=Connaught"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 15:26:01"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"d8ae0fba-dba5-4015-b740-dcfbf8bec6dd","timestamp":"2026-12-18 15:26:05","url":"/api/location/autocomplete?query=Connaught"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"58a12815-c2db-4f20-8942-6892fa5dc5c6","timestamp":"2026-12-18 15:27:33","url":"/api/location/autocomplete"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"bc30de1c-5d63-4407-a4df-5acf04797cdb","timestamp":"2026-12-18 15:27:34","url":"/api/location/autocomplete"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"2dcb309a-eb9d-4474-805e-540c6717832d","timestamp":"2026-12-18 15:27:53","url":"/api/location/geocode?address=Connaught%20Place%2C%20New%20Delhi"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 15:29:41"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"58b4e69b-7dec-45c6-b6ec-4bc33964075f","timestamp":"2026-12-18 15:30:32","url":"/api/location/geocode?address=Connaught%20Place%2C%20New%20Delhi"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 15:31:51"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"10f8fc55-d6fd-4d04-aa44-59d9173c0902","timestamp":"2026-12-18 15:32:06","url":"/api/location/geocode?address=Connaught%20Place%2C%20New%20Delhi"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"3203697d-e7ce-40a1-9b93-ad86df74fa82","timestamp":"2026-12-18 15:33:40","url":"/api/location/geocode"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"ea0ff372-cd8a-461e-90c3-11274913004c","timestamp":"2026-12-18 15:33:43","url":"/api/location/geocode"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"a9c29d7c-5139-4810-8c6f-f6678f095b35","timestamp":"2026-12-18 15:34:51","url":"/api/location/geocode?address=Connaught%20Place"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 15:39:59"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"e83e7a60-30fb-4644-9123-cc696098dbc4","timestamp":"2026-12-18 15:40:06","url":"/api/location/geocode?address=Connaught%20Place"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"672a97bc-7393-43be-adfc-adfad55c37f0","timestamp":"2026-12-18 15:40:08","url":"/api/location/geocode?address=Connaught%20Place"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 16:04:29"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"b96a3112-bcb4-488e-8759-1c764e69acab","timestamp":"2026-12-18 16:04:37","url":"/api/location/geocode?address=Connaught%20Place"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"a619470f-887d-4fe8-97da-76607544bfd8","timestamp":"2026-12-18 16:10:34","url":"/api/location/geocode?address=Connaught%20Place"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 16:30:48"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"68be71b1-9d56-49d6-862b-50997a70e654","timestamp":"2026-12-18 16:30:54","url":"/api/location/geocode?address=Connaught%20Place"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"1e66dfb6-cb24-422c-b174-d0d3c666c406","timestamp":"2026-12-18 16:33:19","url":"/api/location/reverse-geocode?lat=28.6315&lng=77.2167"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"f896fb07-ef39-4d2e-ac94-d713609f6b44","timestamp":"2026-12-18 16:34:33","url":"/api/location/geocode?address=Connaught%20Place,%20New%20Delhi"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"a456b5cc-f842-47da-bb0d-8161bff91fc8","timestamp":"2026-12-18 16:34:47","url":"/api/location/geocode?address=Connaught%20Place"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"b83ed542-b392-4a98-8b60-8f0d3933ec4e","timestamp":"2026-12-18 16:35:53","url":"/api/location/autocomplete?query=jai"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"8dd02d9a-69ff-49d8-a26c-75a85b2e9274","timestamp":"2026-12-18 16:37:06","url":"/api/location/autocomplete?query=ranapa"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"0c2f74b5-2a30-4b2a-9ae8-ee662568385f","timestamp":"2026-12-18 16:39:42","url":"/api/location/autocomplete?query=gomti"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"ced03ebc-c80a-43fc-8ca3-64f757cb1657","timestamp":"2026-12-18 16:44:02","url":"/api/location/reverse-geocode?lat=26.8625254&lng=80.9975272"}
+{"level":"info","message":"Incoming request","method":"GET","requestId":"102fd53a-a7c5-4bab-b9ee-ec901e96d7df","timestamp":"2026-12-18 16:46:54","url":"/api/location/geocode?address=gomati%20nagar"}
+{"level":"warn","message":"Location request failed","requestId":"a7aa422e-a307-4b07-9350-8377a6db108f","status":400,"timestamp":"2026-12-18 17:21:32"}
+{"level":"warn","message":"Location request failed","requestId":"6f3b9f29-2493-4245-b74b-fa7da79de543","status":400,"timestamp":"2026-12-18 17:21:32"}
+{"level":"warn","message":"Location request failed","requestId":"1c093186-5042-46c8-b151-071bf8a9cd36","status":400,"timestamp":"2026-12-18 17:21:32"}
+{"level":"warn","message":"Location request failed","requestId":"1e0a0ac8-0a5c-45fa-b629-ce625901a8b6","status":400,"timestamp":"2026-12-18 17:21:32","upstreamStatus":400}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 17:32:27"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/details/3F45CB","requestId":"d3297bcd-daf3-4cde-aca3-da3bbfb46233","timestamp":"2026-12-18 17:32:52"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/autocomplete","requestId":"084fc6ea-4cff-450f-9802-6643e574a786","timestamp":"2026-12-18 17:33:10"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/geocode","requestId":"63d26bda-3e34-49e8-bd0b-2edbab851223","timestamp":"2026-12-18 17:33:20"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/suggest","requestId":"a408ee82-28bc-437b-9f82-923d3ff8e864","timestamp":"2026-12-18 17:38:15"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/suggest","requestId":"b0e5760c-83f2-4408-a15d-fc370defce1d","timestamp":"2026-12-18 17:40:50"}
+{"level":"warn","message":"Location request failed","requestId":"b0e5760c-83f2-4408-a15d-fc370defce1d","status":400,"timestamp":"2026-12-18 17:40:50"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 17:41:09"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/suggest","requestId":"1dee8808-9bc4-4d5d-9a24-c0a70d796191","timestamp":"2026-12-18 17:41:15"}
+{"level":"warn","message":"Location request failed","requestId":"1dee8808-9bc4-4d5d-9a24-c0a70d796191","status":400,"timestamp":"2026-12-18 17:41:15"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/suggest","requestId":"da30f8ac-0514-4b01-bc1d-5f9adc040aca","timestamp":"2026-12-18 17:42:19"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/suggest","requestId":"5cd5ba2a-38b2-45b8-95d2-1dcae12def1f","timestamp":"2026-12-18 17:43:18"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/details/3F45CB","requestId":"46784842-81fe-4208-a3d5-6608ca8f4ebb","timestamp":"2026-12-18 17:43:33"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/details/3FCXY6","requestId":"b6dbc53a-89bc-43ed-8727-017e757e3731","timestamp":"2026-12-18 17:45:05"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/autocomplete","requestId":"8878729c-88b3-4733-b487-b86cc93924bd","timestamp":"2026-12-18 17:49:00"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/geocode","requestId":"c7a854e4-6551-42ca-8eac-c69e74803241","timestamp":"2026-12-18 17:49:44"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/reverse-geocode","requestId":"c2e98135-dd83-430d-a5c9-3cb01ef61e56","timestamp":"2026-12-18 17:50:02"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/reverse","requestId":"f04676af-7aaa-45f2-bc30-f01a39ad6b2c","timestamp":"2026-12-18 17:51:17"}
+{"level":"info","message":"Incoming request","method":"POST","path":"/api/location/current","requestId":"1636a784-341b-4631-99e2-ac33d17f7d08","timestamp":"2026-12-18 17:54:42"}
+{"level":"info","message":"Incoming request","method":"GET","path":"/api/location/nearby","requestId":"1e7d03cd-2da5-4a04-a16f-57eb3e63cef6","timestamp":"2026-12-18 17:56:29"}
