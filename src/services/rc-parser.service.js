@@ -2,6 +2,10 @@ function cleanValue(value) {
     if (!value) return null;
 
     const cleaned = value
+        // OCR can return decorative or corrupted glyphs inside a value. Keep
+        // letters (including Devanagari), digits, whitespace, and punctuation
+        // that commonly appears in RC names and addresses.
+        .replace(/[^\p{L}\p{M}\p{N}\s.,'’&()\/#:-]/gu, " ")
         .replace(/\s+/g, " ")
         .replace(/^[\s:|+.,-]+|[\s:|+.,-]+$/g, "")
         .replace(/[\s|~\]]+$/g, "")
@@ -75,6 +79,10 @@ function extractHsrp(text, position) {
     return cleanValue(text.match(pattern)?.[1]);
 }
 
+function extractFirstMatch(value, pattern) {
+    return value?.match(pattern)?.[0] || null;
+}
+
 function parseRC(text) {
     const normalizedText = text
         .replace(/\r/g, "")
@@ -92,7 +100,8 @@ function parseRC(text) {
         registrationNumber,
         registrationDate,
         issuingDepartment: /Transport Department/i.test(normalizedText) ? "Transport Department" : null,
-        registeringOffice: cleanValue(normalizedText.match(/\b(MAHANAGAR\s+ARTO\s+[A-Z ]+\([A-Z]{2}\d{2,3}\))/i)?.[1])
+        registeringOffice: cleanValue(normalizedText.match(/\b(MAHANAGAR\s+ARTO\s+[A-Z ]+\([A-Z]{2}\d{2,3}\))/i)?.[1]
+            || normalizedText.match(/\b(LUCKNOW\s*\([A-Z]{2}\d{2,3}\))/i)?.[1])
             || extractLabel(normalizedText, ["ARTO", "RTO"], ["PER", "Form", "Certificate"]),
         purpose: extractLabel(normalizedText, ["Purpose", "urpose"], ["Owner Name", "Dealer's Name"]),
         dealerNameAndAddress: extractLabel(normalizedText, ["Dealer's Name & Address", "Dealer Name & Address"], ["Owner Name", "Full Address"]),
@@ -156,12 +165,49 @@ function parseRC(text) {
         if (value !== null) rcData[field] = cleanValue(value);
     }
 
+    // OCR often mangles the printed "S/W/D of" label into short fragments
+    // such as "Fi of". Separate the following name from the owner's name.
+    const ownerRelation = rcData.ownerName?.match(/\b(?:S\s*\/\s*W\s*\/\s*D|[FS]i?)\s+of\s*[:+|=-]*\s*(.+)$/i);
+    if (ownerRelation) {
+        rcData.ownerName = cleanValue(rcData.ownerName.slice(0, ownerRelation.index));
+        if (!rcData.fatherOrSpouseName) {
+            rcData.fatherOrSpouseName = cleanValue(ownerRelation[1]);
+        }
+    }
+
     if (rcData.model === null && rcData.makerClassification) {
         rcData.model = rcData.makerClassification;
     }
     if (rcData.vehicleUse) {
         const useMatch = rcData.vehicleUse.match(/\b(PRIVATE|GOVT\.?|GOVERNMENT)\b/i);
         rcData.vehicleUse = useMatch ? useMatch[1].toUpperCase() : null;
+    }
+    // Keep values that have a well-defined shape from absorbing OCR fragments
+    // from the next field or from nearby page text.
+    if (rcData.manufactureMonthYear) {
+        rcData.manufactureMonthYear = extractFirstMatch(
+            rcData.manufactureMonthYear,
+            /\b(?:0?[1-9]|1[0-2])\s*[/.-]\s*\d{4}\b/
+        )?.replace(/\s+/g, "") || null;
+    }
+    if (rcData.chassisNumber) {
+        const compact = rcData.chassisNumber.replace(/[^A-Z0-9]/gi, "").toUpperCase();
+        rcData.chassisNumber = compact.match(/[A-Z0-9]{17}/)?.[0] || null;
+    }
+    if (rcData.previousRegistrationNumber) {
+        const compact = rcData.previousRegistrationNumber.replace(/[^A-Z0-9]/gi, "").toUpperCase();
+        rcData.previousRegistrationNumber = compact.match(/[A-Z]{2}\d{1,2}[A-Z]{1,3}\d{1,4}/)?.[0] || null;
+    }
+    if (rcData.cubicCapacity) {
+        const capacity = rcData.cubicCapacity.match(/\d{1,4}(?:[.:]\d{1,2})?/);
+        rcData.cubicCapacity = capacity?.[0].replace(":", ".") || null;
+    }
+    if (rcData.wheelbase) rcData.wheelbase = rcData.wheelbase.match(/\d{2,5}/)?.[0] || null;
+    if (rcData.saleAmount) rcData.saleAmount = rcData.saleAmount.match(/[\d,]+(?:\.\d{1,2})?/)?.[0] || null;
+    if (rcData.purpose) rcData.purpose = rcData.purpose.replace(/\s*(?:[~|]+\s*)?NEW\b[\s\S]*$/i, "").trim();
+    if (rcData.exemptionStatus) {
+        const status = rcData.exemptionStatus.match(/\b(?:NOT\s+EXEMPTED|EXEMPTED)\b/i);
+        rcData.exemptionStatus = status?.[0].toUpperCase() || null;
     }
     if (rcData.cylinderCount) rcData.cylinderCount = rcData.cylinderCount.match(/\d+/)?.[0] || null;
     if (rcData.purpose) rcData.purpose = rcData.purpose.replace(/\s*[~|]+\s*:?[\s]*NEW\s*$/i, "").trim();

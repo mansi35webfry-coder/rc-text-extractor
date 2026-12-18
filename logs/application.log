@@ -44,3 +44,19 @@
 {"level":"info","message":"Text extraction completed successfully","requestId":"27c129b9-8087-4172-9975-714ad82b1792","timestamp":"2026-12-17 18:02:58"}
 {"level":"info","message":"RC data parsing completed","requestId":"27c129b9-8087-4172-9975-714ad82b1792","timestamp":"2026-12-17 18:02:58"}
 {"level":"info","message":"RC document validation successful","requestId":"27c129b9-8087-4172-9975-714ad82b1792","timestamp":"2026-12-17 18:02:58"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 14:02:15"}
+{"level":"info","message":"Incoming request","method":"POST","requestId":"f078411c-0e72-4c0b-9073-31984b774ae9","timestamp":"2026-12-18 14:02:37","url":"/api/rc/upload"}
+{"level":"info","message":"RC document upload started","requestId":"f078411c-0e72-4c0b-9073-31984b774ae9","timestamp":"2026-12-18 14:02:37"}
+{"level":"info","message":"File type verification successful","requestId":"f078411c-0e72-4c0b-9073-31984b774ae9","timestamp":"2026-12-18 14:02:38"}
+{"level":"info","message":"Starting text extraction","requestId":"f078411c-0e72-4c0b-9073-31984b774ae9","timestamp":"2026-12-18 14:02:38"}
+{"level":"info","message":"Text extraction completed successfully","requestId":"f078411c-0e72-4c0b-9073-31984b774ae9","timestamp":"2026-12-18 14:03:05"}
+{"level":"info","message":"RC data parsing completed","requestId":"f078411c-0e72-4c0b-9073-31984b774ae9","timestamp":"2026-12-18 14:03:05"}
+{"level":"info","message":"RC document validation successful","requestId":"f078411c-0e72-4c0b-9073-31984b774ae9","timestamp":"2026-12-18 14:03:05"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-18 14:26:31"}
+{"level":"info","message":"Incoming request","method":"POST","requestId":"cd3df294-5925-4506-96b7-1b428f185449","timestamp":"2026-12-18 14:26:34","url":"/api/rc/upload"}
+{"level":"info","message":"RC document upload started","requestId":"cd3df294-5925-4506-96b7-1b428f185449","timestamp":"2026-12-18 14:26:34"}
+{"level":"info","message":"File type verification successful","requestId":"cd3df294-5925-4506-96b7-1b428f185449","timestamp":"2026-12-18 14:26:35"}
+{"level":"info","message":"Starting text extraction","requestId":"cd3df294-5925-4506-96b7-1b428f185449","timestamp":"2026-12-18 14:26:35"}
+{"level":"info","message":"Text extraction completed successfully","requestId":"cd3df294-5925-4506-96b7-1b428f185449","timestamp":"2026-12-18 14:26:49"}
+{"level":"info","message":"RC data parsing completed","requestId":"cd3df294-5925-4506-96b7-1b428f185449","timestamp":"2026-12-18 14:26:49"}
+{"level":"info","message":"RC document validation successful","requestId":"cd3df294-5925-4506-96b7-1b428f185449","timestamp":"2026-12-18 14:26:49"}
